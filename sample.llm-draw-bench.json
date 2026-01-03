@@ -1,0 +1,33 @@
+{
+  "apiKeys": {
+    "openai": "sk-your-openai-key",
+    "anthropic": "sk-ant-your-anthropic-key",
+    "google": "your-google-api-key",
+    "openrouter": "sk-or-your-openrouter-key"
+  },
+  "whiteboard": {
+    "baseUrl": "https://whiteboard-75tz.onrender.com"
+  },
+  "defaults": {
+    "runs": 3,
+    "judges": ["gpt4o", "claude-sonnet", "gemini-pro"],
+    "output": "./results"
+  },
+  "models": [
+    { "id": "gpt4o", "provider": "openai", "model": "gpt-4o", "enabled": true },
+    { "id": "gpt4o-mini", "provider": "openai", "model": "gpt-4o-mini", "enabled": true },
+    { "id": "claude-sonnet", "provider": "anthropic", "model": "claude-sonnet-4-20250514", "enabled": true },
+    { "id": "claude-haiku", "provider": "anthropic", "model": "claude-3-5-haiku-20241022", "enabled": true },
+    { "id": "gemini-pro", "provider": "google", "model": "gemini-1.5-pro", "enabled": true },
+    { "id": "gemini-flash", "provider": "google", "model": "gemini-1.5-flash", "enabled": true },
+    
+    { "id": "or-gpt4o", "provider": "openrouter", "model": "openai/gpt-4o", "enabled": false },
+    { "id": "or-claude-sonnet", "provider": "openrouter", "model": "anthropic/claude-sonnet-4", "enabled": false },
+    { "id": "or-gemini-pro", "provider": "openrouter", "model": "google/gemini-pro-1.5", "enabled": false },
+    { "id": "or-llama-70b", "provider": "openrouter", "model": "meta-llama/llama-3.3-70b-instruct", "enabled": false },
+    { "id": "or-mistral-large", "provider": "openrouter", "model": "mistralai/mistral-large-2411", "enabled": false },
+    { "id": "or-deepseek-chat", "provider": "openrouter", "model": "deepseek/deepseek-chat", "enabled": false },
+    { "id": "or-qwen-72b", "provider": "openrouter", "model": "qwen/qwen-2.5-72b-instruct", "enabled": false },
+    { "id": "or-command-r-plus", "provider": "openrouter", "model": "cohere/command-r-plus", "enabled": false }
+  ]
+}
